@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Destek | Foto Güney · Konya Yazır</title>
+<meta name="description" content="Foto Güney fotoğraf teslimi, randevu, sipariş ve albüm konularında destek talebinizi online iletin.">
+<link rel="stylesheet" href="stil.css">
+<script src="ayarlar.js" defer></script>
+<style>
+.support-hero{background:linear-gradient(135deg,#e3ebdc,#f7f3e9);padding:60px 0 52px;border-bottom:1px solid var(--line)}
+.support-hero p{font-size:18px;max-width:630px;margin-top:15px}
+.support-grid{display:grid;grid-template-columns:minmax(0,2fr) minmax(0,1fr);gap:20px;align-items:start}
+.support-card{min-width:0}.support-card h2{font-size:clamp(28px,4vw,36px);margin-bottom:12px}
+.form-note{font-size:14px;margin-bottom:16px}
+.form-frame{display:block;width:100%;height:1150px;border:0;border-radius:14px;background:#f5f5ef;margin-top:18px}
+.form-link{margin-top:12px}.support-aside{display:grid;gap:20px}.support-aside h3{margin-bottom:13px}.support-aside p{margin-bottom:15px}
+.faq{display:grid;gap:12px}.faq details{padding:16px;border:1px solid var(--line);border-radius:12px;background:#faf9f2}.faq summary{font-weight:650;cursor:pointer}.faq details p{margin:10px 0 0}
+nav a[aria-current="page"]{color:var(--olive);text-decoration:underline;text-underline-offset:5px}.actions a[hidden]{display:none}
+@media(max-width:850px){.support-grid{grid-template-columns:1fr}.support-hero{padding:42px 0}.support-hero p{font-size:16px}.form-frame{height:1250px}}@media(max-width:440px){.support-card{padding:12px}.form-frame{height:1350px}}
+</style>
+</head>
+<body>
+<div class="top">KONYA · SELÇUKLU · YAZIR &nbsp; | &nbsp; SINCE 2006</div>
+<header><div class="wrap nav"><a class="logo" href="index.html"><span class="mark">G</span><span>FOTO GÜNEY<small>SINCE 2006</small></span></a><button class="menu" id="menu" aria-expanded="false" aria-controls="nav">Menü</button><nav id="nav"><a href="index.html">Ana Sayfa</a><a href="index.html#hizmetler">Hizmetler</a><a href="index.html#galeri">Galeri</a><a href="index.html#takvim">Çekim Takvimi</a><a href="destek.html" aria-current="page">Destek</a><a href="index.html#iletisim">İletişim</a></nav><a class="btn" href="index.html#takvim">Tarih Sorgula</a></div></header>
+<main>
+<section class="support-hero"><div class="wrap"><div class="eyebrow">Destek</div><h1>Size nasıl<br>yardımcı olabiliriz?</h1><p>Fotoğraf teslimi, düzenleme, randevu ve siparişlerinizle ilgili destek talebinizi bize iletin.</p></div></section>
+<section class="section wrap support-grid"><article class="card support-card"><h2>Destek talebi oluştur</h2>
+<p class="form-note">Form Google Formlar üzerinden gönderilir. Talebinizdeki iletişim bilgilerini size dönüş yapmak için kullanırız. Lütfen kimlik, banka veya sağlık bilgileri gibi hassas verileri yazmayın.</p>
+<a class="btn alt form-link" href="https://docs.google.com/forms/d/e/1FAIpQLSc82lNmbX4rcjftjYeOqOrs58hBCR5uOCZUCyKCJoqqmaXX9Q/viewform" target="_blank" rel="noopener noreferrer">Formu ayrı sekmede aç</a>
+<iframe class="form-frame" title="Foto Güney müşteri destek talebi" src="https://docs.google.com/forms/d/e/1FAIpQLSc82lNmbX4rcjftjYeOqOrs58hBCR5uOCZUCyKCJoqqmaXX9Q/viewform?embedded=true" referrerpolicy="strict-origin-when-cross-origin">Formu yukarıdaki bağlantıdan açabilirsiniz.</iframe>
+</article>
+<aside class="support-aside"><article class="card"><div class="eyebrow">İletişim</div><h3>Foto Güney</h3><p id="address">Yazır, Selçuklu / Konya</p><p id="phone"></p><div class="actions"><a class="btn" id="direct" href="index.html#iletisim">WhatsApp</a><a class="btn alt" id="call" href="index.html#iletisim">Telefonla Ara</a></div></article><article class="card"><h3>Sık sorulan sorular</h3><div class="faq"><details><summary>Randevu tarihimi nasıl değiştirebilirim?</summary><p>Destek konusuna randevu değişikliği yazın, mevcut tarihinizi ve istediğiniz yeni tarihi belirtin. Stüdyonun onayı gereklidir.</p></details><details><summary>Fotoğraflarım ne zaman hazır olur?</summary><p>Çekim tarihinizi ve hizmet türünüzü belirterek teslim durumunu sorabilirsiniz.</p></details><details><summary>Destek mesajım nasıl gönderilir?</summary><p>Formdaki alanları doldurun ve Gönder düğmesine basın. Talebiniz Google Formlar üzerinden stüdyoya ulaşır.</p></details></div></article></aside></section>
+</main>
+<footer><div class="wrap foot"><a class="logo" href="index.html"><span class="mark">G</span><span>FOTO GÜNEY<small>SINCE 2006</small></span></a><p>© Foto Güney · Konya Yazır</p><a href="index.html#takvim">Çekim Takvimi</a></div></footer>
+<script>
+window.addEventListener("DOMContentLoaded",()=>{
+ const $=id=>document.getElementById(id),cfg=window.FOTO_GUNEY||{},valid=/^\d{8,15}$/.test(cfg.whatsapp||"");
+ const url=message=>"https://wa.me/"+cfg.whatsapp+"?text="+encodeURIComponent(message);
+ $("address").textContent=cfg.adres||"Yazır, Selçuklu / Konya";$("phone").textContent=cfg.telefon||"";
+ if(valid)$("direct").href=url("Merhaba Foto Güney, destek almak istiyorum.");
+ if(/^\+?\d{7,15}$/.test(cfg.telefon||""))$("call").href="tel:"+cfg.telefon;
+ if(!valid)$("direct").hidden=true;
+ if(!/^\+?\d{7,15}$/.test(cfg.telefon||""))$("call").hidden=true;
+ $("menu").addEventListener("click",()=>{$("menu").setAttribute("aria-expanded",String($("nav").classList.toggle("open")))});
+});
+</script>
+</body></html>
